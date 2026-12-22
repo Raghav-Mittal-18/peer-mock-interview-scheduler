@@ -1,0 +1,6 @@
+{
+  "name": "PeerPrep — Mock Interview Scheduler",
+  "description": "Secure peer mock interview scheduling platform with role-based access, atomic double-booking prevention, structured scoring feedback, progress analytics, and real-time notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
