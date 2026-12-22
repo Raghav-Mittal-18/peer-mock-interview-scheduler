@@ -1,15 +1,39 @@
+# Dependencies and build output
 node_modules
 dist
 coverage
+.vite
+*.tsbuildinfo
+.eslintcache
+server.js
+
+# Secrets and environment files
 .env
 .env.*
 !.env.example
-*.log
+.npmrc
 *.pem
 *.key
 *.crt
 *.p12
-*.bak
+*.pfx
+*.jks
+id_rsa*
+
+# Local data and logs
+*.db
+*.sqlite
+*.sqlite3
+data/
+logs/
+*.log
+npm-debug.log*
+
+# Tool and editor folders
+.aistudio/
+.vscode/
+.idea/
 .DS_Store
-server.js
-.vite
+
+# Backups
+*.bak
