@@ -97,5 +97,4 @@ curl -b cookies.txt http://localhost:3000/api/slots
 - `docs/PLAN.md` — Architecture, API contract, data model, state machine, threat model.
 - `SECURITY.md` — Security safeguards, audit commands, secret rotation, limitations.
 - `DECISIONS.md` — Design and engineering decisions.
-- `PROGRESS.md` — Milestone progress log.
 - `backend/src/models/`, `backend/src/utils/dto.ts`, & `backend/src/services/mongoServices.ts` — Full Mongoose schemas, unique partial indexes, strict DTO serializers, atomic `findOneAndUpdate`, and aggregation pipelines.
